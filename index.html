@@ -3,37 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JS SignalCraft — Step Code Builder</title>
+  <title>JS SignalCraft — Step Code Studio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="top">
-    <h1>JS SignalCraft</h1>
-    <p>মালিক: জাকির (Zakir) — অক্ষর থেকে লাইন, লাইন থেকে সম্পূর্ণ কোড</p>
+  <header class="top-bar">
+    <div class="brand-box">
+      <span class="badge">JS SIGNALCRAFT</span>
+      <h1>JS SignalCraft Code Studio</h1>
+      <p class="owner-info">মালিক ও নির্মাতা: <strong>জাকির (Zakir)</strong> — ১ অক্ষর থেকে সম্পূর্ণ কোড</p>
+    </div>
   </header>
 
-  <nav id="lang-tabs" class="tabs"></nav>
+  <nav id="lang-tabs" class="tabs" aria-label="ভাষার তালিকা"></nav>
 
-  <main class="grid">
+  <main class="main-grid">
     <section class="panel">
       <div class="controls">
         <button id="prev-step" type="button">◀ আগের ধাপ</button>
-        <span id="step-label">ধাপ ১</span>
+        <span id="step-label" class="step-badge">ধাপ ১</span>
         <button id="next-step" type="button">পরের ধাপ ▶</button>
+        <button id="autoplay-btn" type="button">▶ Auto-Play</button>
+        <button id="reset-btn" type="button">↺ Reset</button>
       </div>
-      <div id="line-list" class="lines"></div>
+      <div id="line-list" class="lines-wrap"></div>
     </section>
 
     <section class="panel">
-      <h2>সম্পূর্ণ কোড / প্রিভিউ</h2>
-      <pre id="full-code"></pre>
+      <div class="code-header">
+        <h2>সম্পূর্ণ কোড</h2>
+        <button id="copy-btn" type="button" class="copy-btn">📋 কপি কোড</button>
+      </div>
+      <pre id="full-code" class="code-box"></pre>
+      <p id="copy-status" class="copy-status" aria-live="polite"></p>
     </section>
   </main>
 
-  <footer class="foot">
-    <span>© 2026 JS SignalCraft | মালিক: জাকির (Zakir)</span>
-    <a href="legal.html#privacy">প্রাইভেসি পলিসি</a>
-    <a href="legal.html#terms">টার্মস</a>
+  <footer class="footer-bar">
+    <div class="footer-left">
+      <span>© 2026 JS SignalCraft | মালিক: জাকির (Zakir)</span>
+    </div>
+    <div class="footer-links">
+      <a href="legal.html#privacy">প্রাইভেসি পলিসি</a>
+      <a href="legal.html#terms">টার্মস অ্যান্ড কন্ডিশনস</a>
+    </div>
   </footer>
 
   <script src="stages-data.js"></script>
