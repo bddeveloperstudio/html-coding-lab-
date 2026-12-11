@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS SignalCraft — Learn HTML Coding</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="wrap nav">
+      <a href="#top" class="brand">⚡ JS SignalCraft <span>BETA</span></a>
+      <nav class="links">
+        <a href="#lessons">Learn</a>
+        <a href="#editor">Editor</a>
+        <a href="#lessons">Challenges</a>
+        <a href="#tools">Tools</a>
+        <button type="button" data-modal="docs">Docs</button>
+        <button type="button" class="pill" data-modal="profile">Z • Zakir</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Learn <span>HTML Coding</span></h1>
+      <p>Master HTML, CSS &amp; JavaScript with JS SignalCraft. Write code, see it live, and build projects — right in your browser.</p>
+      <div class="cta">
+        <button type="button" class="btn primary" id="startBtn">▶ Start Coding</button>
+        <a href="#lessons" class="btn ghost">📄 View Lessons</a>
+      </div>
+      <div class="chips">
+        <button type="button" id="chipRun">⚡ Instant Preview</button>
+        <button type="button" id="chipLearn">🛡️ Beginner Friendly</button>
+        <button type="button" id="chipShare">&lt;/&gt; Save &amp; Share</button>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="editor">
+      <div class="sec-head">
+        <div>
+          <h2>Interactive Workspace</h2>
+          <p>Edit code and preview live in real time</p>
+        </div>
+        <span class="tag" id="activeTitle">Active: My First Site</span>
+      </div>
+
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-top">
+            <strong>&lt;/&gt; HTML Code Editor</strong>
+            <div>
+              <button type="button" class="mini" id="copyBtn">Copy</button>
+              <button type="button" class="mini" id="resetBtn">Reset</button>
+            </div>
+          </div>
+          <div class="tabs">
+            <button type="button" class="tab active" data-tab="html">HTML</button>
+            <button type="button" class="tab" data-tab="css">CSS</button>
+            <button type="button" class="tab" data-tab="js">JS</button>
+          </div>
+          <div class="code-wrap">
+            <pre class="lines" id="lines" aria-hidden="true">1</pre>
+            <textarea id="codeArea" spellcheck="false"></textarea>
+          </div>
+          <div class="box-bot">
+            <button type="button" class="btn primary sm" id="runBtn">▶ Run</button>
+            <span class="meta" id="metaInfo">Auto-save • 0.0KB • UTF-8</span>
+          </div>
+        </div>
+
+        <div class="box">
+          <div class="box-top">
+            <strong>Live Preview <span class="live">● Live • Synced</span></strong>
+            <span class="meta" id="docTitleMini">My First Site</span>
+            <div>
+              <button type="button" class="mini" id="refreshBtn">↻</button>
+              <button type="button" class="mini" id="popBtn">↗</button>
+            </div>
+          </div>
+          <div class="stage" id="stage">
+            <iframe id="frame" title="Preview" sandbox="allow-scripts allow-modals"></iframe>
+          </div>
+          <div class="box-bot">
+            <div class="modes">
+              <button type="button" class="mode active" data-mode="fast">⚡ Fast</button>
+              <button type="button" class="mode" data-mode="mobile">📱 Responsive</button>
+              <button type="button" class="mode" data-mode="clean">✨ Clean</button>
+            </div>
+            <span class="meta" id="dimInfo">Rendered Output • 1024×640</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="lessons">
+      <div class="sec-head">
+        <div>
+          <h2>HTML Lessons</h2>
+          <p>Step-by-step lessons to build your skills</p>
+        </div>
+        <button type="button" class="link-btn" id="allLessonsBtn">See all 12 lessons →</button>
+      </div>
+      <div class="grid-4" id="lessonsList"></div>
+    </section>
+
+    <section class="wrap sec" id="tools">
+      <h2>Try It Yourself Challenges</h2>
+      <p class="sub">Practice by building these • Intermediate • 15–20 min</p>
+      <div class="grid-4">
+        <article class="card">
+          <h3>🎨 Color Picker</h3>
+          <p>Pick colors and copy hex/RGB.</p>
+          <button type="button" class="link-btn tool-btn" data-tool="color">Open Tool →</button>
+        </article>
+        <article class="card">
+          <h3>⊞ Flexbox Playground</h3>
+          <p>Experiment with flexbox layouts.</p>
+          <button type="button" class="link-btn tool-btn" data-tool="flex">Open Tool →</button>
+        </article>
+        <article class="card">
+          <h3>♿ Accessibility Checker</h3>
+          <p>Check contrast &amp; ARIA basics.</p>
+          <button type="button" class="link-btn tool-btn" data-tool="a11y">Open Tool →</button>
+        </article>
+        <article class="card">
+          <h3>Rε Regex Tester</h3>
+          <p>Test and debug regex patterns.</p>
+          <button type="button" class="link-btn tool-btn" data-tool="regex">Open Tool →</button>
+        </article>
+      </div>
+      <div class="tool-box" id="toolBox" hidden>
+        <div class="box-top">
+          <strong id="toolTitle">Tool</strong>
+          <button type="button" class="mini" id="closeToolBtn">✕</button>
+        </div>
+        <div id="toolBody" class="tool-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-wrap">
+      <div>
+        <strong>JS SignalCraft</strong> • Learn. Build. Ship.
+        <small>© 2026 <strong>JS SignalCraft</strong> — Owned by <strong>Zakir (জাকির)</strong></small>
+      </div>
+      <div class="links">
+        <button type="button" data-modal="privacy">Privacy</button>
+        <button type="button" data-modal="terms">Terms</button>
+        <button type="button" data-modal="github">GitHub</button>
+        <button type="button" data-modal="discord">Discord</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-bg" id="modalBg" hidden>
+    <div class="modal">
+      <div class="box-top">
+        <strong id="modalTitle">Info</strong>
+        <button type="button" class="mini" id="closeModalBtn">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="editor.js"></script>
+  <script src="tools.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
